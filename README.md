@@ -34,13 +34,6 @@
 * **PWA Engine:** Service Worker & Web App Manifest generated dynamically.
 * **Metadata & SEO:** Schema.org (JSON-LD), Open Graph Protocol, Twitter Cards.
 
----
-
-## 🚀 التشغيل والتثبيت المحلي (Getting Started)
-
-لا يتطلب المشروع أي بيئة تشغيل معقدة أو تثبيت حزم `Node.js`؛ فهو مبني بواسطة تقنيات الويب القياسية.
-
-### 1. استنساخ المستودع (Clone Repository)
-```bash
-git clone [https://github.com/haythamzeidan/birds-hub.git](https://github.com/haythamzeidan/birds-hub.git)
-cd birds-hub
+* رابط التطبيق
+ https://wazefapress.github.io/Birds-Hub-PWA/
+  
