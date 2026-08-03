@@ -1,5 +1,7 @@
 # 🦜 موسوعة طيور الزينة الشاملة | Birds Hub PWA
 
+<img width="1024" height="1536" alt="birds" src="https://github.com/user-attachments/assets/73d3f0dd-c318-4e36-90ac-4dab74441f7d" />
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
